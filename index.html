@@ -451,7 +451,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <div>
       <div class="hd-eyebrow">Hyundai · Samarkand</div>
       <h1 class="hd-title">Маркетинговый дашборд</h1>
-      <p class="hd-sub" id="takeaway">Период <span data-draw="val" class="dash-skeleton" data-source="kpi" data-field="from" data-row="0" data-fmt="dm">—</span> — <span data-draw="val" class="dash-skeleton" data-source="kpi" data-field="to" data-row="0" data-fmt="dm">—</span>: <b data-draw="val" class="dash-skeleton" data-source="kpi" data-field="rl" data-row="0">—</b> обращений, <b data-draw="val" class="dash-skeleton" data-source="kpi" data-field="sales" data-row="0">—</b> продаж, стоимость продажи <b data-draw="val" class="dash-skeleton" data-source="kpi" data-field="cac" data-row="0" data-fmt="usd">—</b>.</p>
+      <p class="hd-sub" id="takeaway">Период <span data-draw="val" class="dash-skeleton" data-source="kpi" data-field="from" data-row="0" data-fmt="dm">—</span> — <span data-draw="val" class="dash-skeleton" data-source="kpi" data-field="to" data-row="0" data-fmt="dm">—</span>: <b data-draw="val" class="dash-skeleton" data-source="kpi" data-field="rl" data-row="0">—</b> обращений, <b data-draw="val" class="dash-skeleton" data-source="kpi" data-field="contract" data-row="0">—</b> договоров, <b data-draw="val" class="dash-skeleton" data-source="kpi" data-field="sales" data-row="0">—</b> продаж, стоимость продажи <b data-draw="val" class="dash-skeleton" data-source="kpi" data-field="cac" data-row="0" data-fmt="usd">—</b>.</p>
       <p class="hd-sub" id="takeaway-uz" hidden>Период <span data-draw="val" data-source="kpi" data-field="from" data-row="0" data-fmt="dm">—</span> — <span data-draw="val" data-source="kpi" data-field="to" data-row="0" data-fmt="dm">—</span>: <b data-draw="val" data-source="proc_dist" data-field="rl" data-row="0">—</b> рабочих листов от дистрибьютора, <b data-draw="val" data-source="proc_dist" data-field="visited" data-row="0">—</b> визитов, <b data-draw="val" data-source="proc_dist" data-field="sales" data-row="0">—</b> продаж. Расходов у этой воронки нет.</p>
     </div>
   </header>
@@ -497,6 +497,10 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
         <div class="hd-kpi-value"><span data-draw="val" class="dash-skeleton" data-source="kpi" data-field="visited" data-row="0">—</span></div>
         <div class="hd-kpi-foot" data-draw="delta" data-source="kpi" data-field="d_visited" data-row="0" data-good="up"></div>
         <div class="hd-note">сами <span data-draw="val" data-source="kpi" data-field="visited_self" data-row="0">—</span> · из рекламы и звонков <span data-draw="val" data-source="kpi" data-field="visited_ads" data-row="0">—</span></div></div>
+      <div class="hd-card hd-kpi" id="kpi-contract"><span class="hd-label">Договоры</span>
+        <div class="hd-kpi-value"><span data-draw="val" class="dash-skeleton" data-source="kpi" data-field="contract" data-row="0">—</span></div>
+        <div class="hd-kpi-foot" data-draw="delta" data-source="kpi" data-field="d_contract" data-row="0" data-good="up"></div>
+        <div class="hd-note">этап «Контракт» · <span data-draw="val" data-source="kpi" data-field="cr_contract" data-row="0" data-fmt="pct1">—</span> от визитов</div></div>
       <div class="hd-card hd-kpi" id="kpi-sales"><span class="hd-label">Продажи</span>
         <div class="hd-kpi-value"><span data-draw="val" class="dash-skeleton" data-source="kpi" data-field="sales" data-row="0">—</span></div>
         <div class="hd-kpi-foot" data-draw="delta" data-source="kpi" data-field="d_sales" data-row="0" data-good="up"></div>
@@ -577,6 +581,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
       <div class="hd-card hd-kpi"><span class="hd-label">Расход</span><div class="hd-kpi-value"><span data-draw="val" data-source="proc_sam" data-field="spend" data-row="0" data-fmt="usd">—</span></div><div class="hd-note">цена обращения <span data-draw="val" data-source="proc_sam" data-field="cpl" data-row="0" data-fmt="usda">—</span></div></div>
       <div class="hd-card hd-kpi hd-kpi-speed"><span class="hd-label">Взяли за 15 минут</span><div class="hd-kpi-value"><span data-draw="val" data-source="sam_head" data-field="fast_pct" data-row="0" data-fmt="pct">—</span></div><div class="hd-note">цель 80% · медиана <span data-draw="val" data-source="sam_head" data-field="median_min" data-row="0" data-fmt="min">—</span></div></div>
       <div class="hd-card hd-kpi"><span class="hd-label">Дошли до салона</span><div class="hd-kpi-value"><span data-draw="val" data-source="sam_head" data-field="visit_pct" data-row="0" data-fmt="pct">—</span></div><div class="hd-note"><span data-draw="val" data-source="sam_head" data-field="visited" data-row="0" data-fmt="int">—</span> клиентов · визит <span data-draw="val" data-source="proc_sam" data-field="cost_visit" data-row="0" data-fmt="usda">—</span></div></div>
+      <div class="hd-card hd-kpi"><span class="hd-label">Договоры</span><div class="hd-kpi-value"><span data-draw="val" data-source="sam_head" data-field="contracts" data-row="0" data-fmt="int">—</span></div><div class="hd-note"><span data-draw="val" data-source="sam_head" data-field="contract_visit_pct" data-row="0" data-fmt="pct">—</span> от визитов</div></div>
       <div class="hd-card hd-kpi hd-kpi-goal"><span class="hd-label">Продажи</span><div class="hd-kpi-value"><span data-draw="val" data-source="sam_head" data-field="sales" data-row="0" data-fmt="int">—</span></div><div class="hd-note">цена продажи <span data-draw="val" data-source="proc_sam" data-field="cac" data-row="0" data-fmt="usd">—</span></div></div>
     </div>
     <div class="hd-grid2">
@@ -610,6 +615,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
       <div class="hd-card hd-kpi"><span class="hd-label">Заявок от дистрибьютора</span><div class="hd-kpi-value"><span data-draw="val" data-source="uz_head" data-field="rl" data-row="0" data-fmt="int">—</span></div><div class="hd-note">рабочие листы в AutoCRM</div></div>
       <div class="hd-card hd-kpi hd-kpi-speed"><span class="hd-label">Взяли за 15 минут</span><div class="hd-kpi-value"><span data-draw="val" data-source="uz_head" data-field="fast_pct" data-row="0" data-fmt="pct">—</span></div><div class="hd-note">цель 80% · медиана <span data-draw="val" data-source="uz_head" data-field="median_min" data-row="0" data-fmt="min">—</span></div></div>
       <div class="hd-card hd-kpi"><span class="hd-label">Дошли до салона</span><div class="hd-kpi-value"><span data-draw="val" data-source="uz_head" data-field="visit_pct" data-row="0" data-fmt="pct">—</span></div><div class="hd-note"><span data-draw="val" data-source="uz_head" data-field="visited" data-row="0" data-fmt="int">—</span> клиентов</div></div>
+      <div class="hd-card hd-kpi"><span class="hd-label">Договоры</span><div class="hd-kpi-value"><span data-draw="val" data-source="uz_head" data-field="contracts" data-row="0" data-fmt="int">—</span></div><div class="hd-note"><span data-draw="val" data-source="uz_head" data-field="contract_visit_pct" data-row="0" data-fmt="pct">—</span> от визитов</div></div>
       <div class="hd-card hd-kpi hd-kpi-goal"><span class="hd-label">Продажи</span><div class="hd-kpi-value"><span data-draw="val" data-source="uz_head" data-field="sales" data-row="0" data-fmt="int">—</span></div><div class="hd-note"><span data-draw="val" data-source="uz_head" data-field="sale_pct" data-row="0" data-fmt="pct1">—</span> от заявок</div></div>
     </div>
     <div class="hd-grid2">
@@ -1048,7 +1054,7 @@ dash.calc('kpi', {
     };
     const cur = calc(w.from, w.to), prev = w.pf ? calc(w.pf, w.pt) : null;
     const row = { ...cur, from: w.from, to: w.to, prev_from: w.pf, prev_to: w.pt, last_date: w.mx };
-    for (const k of ['spend', 'rl', 'visited', 'sales', 'cpl', 'cost_visit', 'cr_visit', 'cr_sale', 'cac', 'meta_spend', 'forms', 'calls', 'cost_form', 'cost_call']) {
+    for (const k of ['spend', 'rl', 'visited', 'contract', 'sales', 'cpl', 'cost_visit', 'cr_visit', 'cr_sale', 'cac', 'meta_spend', 'forms', 'calls', 'cost_form', 'cost_call']) {
       row['d_' + k] = prev && prev[k] ? H.r4((cur[k] - prev[k]) / prev[k]) : null;
     }
     return [row];
@@ -1414,13 +1420,13 @@ dash.calc('slots', {
   const models = (rl) => { const names = [...new Set(rl.map((r) => r.model || 'Не указана'))]; return names.map((m) => { const g = rl.filter((r) => (r.model || 'Не указана') === m); return { name: m, n: g.length, share: H.r4(H.div(g.length, rl.length)), visited: H.sum(g, (r) => r.visited), sales: H.sum(g, (r) => r.sale) }; }).sort((a, b) => b.n - a.n); };
   const head = (rl) => {
     const tk = rl.filter((r) => r.taken_at && r.take_min != null), fast = tk.filter((r) => r.take_min <= 15).length;
-    const v = H.sum(rl, (r) => r.visited), s = H.sum(rl, (r) => r.sale), ref = rl.filter((r) => r.reason && !r.visited).length;
-    return { rl: rl.length, fast_pct: H.r4(H.div(fast, rl.length)), median_min: H.median(tk.map((r) => r.take_min)), visited: v, visit_pct: H.r4(H.div(v, rl.length)), sales: s, sale_pct: H.r4(H.div(s, rl.length)), refused: ref, refused_pct: H.r4(H.div(ref, rl.length)), not_taken: rl.length - rl.filter((r) => r.taken_at).length };
+    const v = H.sum(rl, (r) => r.visited), c = H.sum(rl, (r) => r.contract), s = H.sum(rl, (r) => r.sale), ref = rl.filter((r) => r.reason && !r.visited).length;
+    return { rl: rl.length, fast_pct: H.r4(H.div(fast, rl.length)), median_min: H.median(tk.map((r) => r.take_min)), visited: v, visit_pct: H.r4(H.div(v, rl.length)), contracts: c, contract_visit_pct: H.r4(H.div(c, v)), sales: s, sale_pct: H.r4(H.div(s, rl.length)), refused: ref, refused_pct: H.r4(H.div(ref, rl.length)), not_taken: rl.length - rl.filter((r) => r.taken_at).length };
   };
   const pct = (v) => H.fmt(v, 'pct');
   const verdict = (k, who) => {
     if (!k.rl) return `За период ${who} рабочих листов нет.`;
-    const parts = [`${k.rl} ${who}`, `${pct(k.fast_pct)} взяли в работу за 15 минут (цель 80%)`, `${k.visited} ${k.visited === 1 ? 'клиент дошёл' : 'клиентов дошли'} до салона`, `${k.sales} ${k.sales === 1 ? 'продажа' : 'продаж'}`];
+    const parts = [`${k.rl} ${who}`, `${pct(k.fast_pct)} взяли в работу за 15 минут (цель 80%)`, `${k.visited} ${k.visited === 1 ? 'клиент дошёл' : 'клиентов дошли'} до салона`, `${k.contracts} ${k.contracts === 1 ? 'договор' : k.contracts >= 2 && k.contracts <= 4 ? 'договора' : 'договоров'}`, `${k.sales} ${k.sales === 1 ? 'продажа' : 'продаж'}`];
     let tail = '';
     if (k.fast_pct != null && k.fast_pct < 0.5) tail = ' Главная потеря — медленная реакция на заявку.';
     else if (k.visit_pct != null && k.visit_pct < 0.15) tail = ' Главная потеря — заявки не доходят до визита.';
